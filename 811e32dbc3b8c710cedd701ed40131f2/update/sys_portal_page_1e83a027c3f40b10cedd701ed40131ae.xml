@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update node_type="sys_portal_page" unload_date="2026-05-18 06:24:46">
+    <sys_portal_page action="INSERT_OR_UPDATE">
+        <layout display_value="layout_2_across">f6defafa0a0a0b12000d5016bd12ff06</layout>
+        <order/>
+        <read_roles/>
+        <roles/>
+        <selectable>false</selectable>
+        <sys_class_name>sys_portal_page</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 19:33:22</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1e83a027c3f40b10cedd701ed40131ae</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>catalog_marketing_events_catalog</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Marketing Events Application" source="x_2054566_market_0">811e32dbc3b8c710cedd701ed40131f2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Marketing Events Application">811e32dbc3b8c710cedd701ed40131f2</sys_scope>
+        <sys_update_name>sys_portal_page_1e83a027c3f40b10cedd701ed40131ae</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 19:33:22</sys_updated_on>
+        <title>catalog_marketing_events_catalog</title>
+        <user/>
+        <view>catalog_marketing_events_catalog</view>
+    </sys_portal_page>
+</record_update>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="72060ce7c3f00b10cedd701ed4013115" label="Attendee" max_length="40" name="x_2054566_market_0_attendee" type="collection">
+        <element label="Last name" max_length="40" name="last_name" type="string"/>
+        <element display="true" label="Email" max_length="40" name="email" type="string"/>
+        <element label="First name" max_length="40" name="first_name" type="string"/>
+        <element label="Phone" max_length="40" name="phone" type="string"/>
+        <element label="Marketing Event" max_length="32" name="marketing_event" reference="x_2054566_market_0_marketing_event_table" type="reference"/>
+        <index name="index">
+            <element name="marketing_event"/>
+        </index>
+    </element>
+</database>

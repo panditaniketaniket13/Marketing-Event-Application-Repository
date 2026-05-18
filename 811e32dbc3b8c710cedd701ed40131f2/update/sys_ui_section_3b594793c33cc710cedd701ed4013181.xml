@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="3b594793c33cc710cedd701ed4013181" sys_domain="global" table="x_2054566_market_0_equipment_request" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>type</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-17 13:18:00</sys_created_on>
+            <sys_id>bb9dcf9bc33cc710cedd701ed401319e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_2054566_market_0_equipment_request" sys_domain="global" view="Default view">3b594793c33cc710cedd701ed4013181</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-17 13:18:00</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>cost</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-17 13:18:00</sys_created_on>
+            <sys_id>3b9dcf9bc33cc710cedd701ed401319f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_2054566_market_0_equipment_request" sys_domain="global" view="Default view">3b594793c33cc710cedd701ed4013181</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-17 13:18:00</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-17 13:18:00</sys_created_on>
+            <sys_id>b79dcf9bc33cc710cedd701ed40131a0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_2054566_market_0_equipment_request" sys_domain="global" view="Default view">3b594793c33cc710cedd701ed4013181</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-17 13:18:00</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>needed_from</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-17 13:18:00</sys_created_on>
+            <sys_id>379dcf9bc33cc710cedd701ed40131a1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_2054566_market_0_equipment_request" sys_domain="global" view="Default view">3b594793c33cc710cedd701ed4013181</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-17 13:18:00</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>needed_until</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-17 13:18:00</sys_created_on>
+            <sys_id>b39dcf9bc33cc710cedd701ed40131a2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_2054566_market_0_equipment_request" sys_domain="global" view="Default view">3b594793c33cc710cedd701ed4013181</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-17 13:18:00</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>marketing_event</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-17 13:18:00</sys_created_on>
+            <sys_id>339dcf9bc33cc710cedd701ed40131a3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_2054566_market_0_equipment_request" sys_domain="global" view="Default view">3b594793c33cc710cedd701ed4013181</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-17 13:18:00</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>x_2054566_market_0_equipment_request</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-17 12:59:26</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3b594793c33cc710cedd701ed4013181</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2054566_market_0_equipment_request</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Marketing Events Application" source="x_2054566_market_0">811e32dbc3b8c710cedd701ed40131f2</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Marketing Events Application">811e32dbc3b8c710cedd701ed40131f2</sys_scope>
+            <sys_update_name>sys_ui_section_3b594793c33cc710cedd701ed4013181</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-17 12:59:26</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

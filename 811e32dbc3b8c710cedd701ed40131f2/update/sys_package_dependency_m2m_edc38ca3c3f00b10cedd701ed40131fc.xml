@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="System Import Sets" source="com.glide.system_import_set">1b6be606183232108bb255f46a373a90</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 17:14:35</sys_created_on>
+        <sys_id>edc38ca3c3f00b10cedd701ed40131fc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="Marketing Events Application" source="x_2054566_market_0">811e32dbc3b8c710cedd701ed40131f2</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 17:14:35</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

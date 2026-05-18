@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="43190f53c33cc710cedd701ed4013106" label="Equipment Request " max_length="40" name="x_2054566_market_0_equipment_request" type="collection">
+        <element label="Needed from" mandatory="true" max_length="40" name="needed_from" type="glide_date"/>
+        <element label="Marketing event" mandatory="true" max_length="32" name="marketing_event" reference="x_2054566_market_0_marketing_event_table" type="reference"/>
+        <element display="true" label="Type" max_length="40" name="type" type="string"/>
+        <element label="Cost" max_length="38" name="cost" type="currency"/>
+        <element label="Needed until" mandatory="true" max_length="40" name="needed_until" type="glide_date"/>
+        <index name="index">
+            <element name="marketing_event"/>
+        </index>
+    </element>
+</database>

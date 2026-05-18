@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1a314353c3f8c710cedd701ed401311c" label="Marketing Event " max_length="40" name="x_2054566_market_0_marketing_event_table" type="collection">
+        <element label="Budget" max_length="38" name="budget" type="currency"/>
+        <element attributes="omit_sys_original=true" label="Event cost" max_length="20" name="u_event_cost" read_only="true" type="currency"/>
+        <element attributes="omit_sys_original=true" label="Budget remaining" max_length="20" name="u_budget_remaining" read_only="true" type="currency"/>
+        <element label="End Date" max_length="40" name="end_date" type="glide_date"/>
+        <element label="Start Date" max_length="40" name="start_date" type="glide_date"/>
+        <element label="Sponser" max_length="40" name="sponser" type="string"/>
+        <element choice="1" label="City" max_length="40" name="city" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Dallas" sequence="0" value="1"/>
+                <element inactive_on_update="false" label="Kansas City" sequence="1" value="2"/>
+                <element inactive="true" inactive_on_update="true" label="Navi Mumbai" sequence="2" value="10"/>
+                <element inactive="true" inactive_on_update="true" label="Pune" sequence="0" value="8"/>
+                <element inactive_on_update="false" label="Sydney" sequence="5" value="6"/>
+                <element inactive_on_update="false" label="San Jose" sequence="3" value="4"/>
+                <element inactive_on_update="false" label="Portland" sequence="4" value="5"/>
+                <element inactive_on_update="false" label="London" sequence="2" value="3"/>
+                <element inactive="true" inactive_on_update="true" label="Jaipur" sequence="1" value="9"/>
+                <element inactive_on_update="false" label="Mumbai" sequence="6" value="7"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Name" max_length="32" name="u_reference_1" reference="sys_user" type="reference"/>
+        <element label="Number of attendees expected" max_length="40" name="number_of_attendees_expected" type="integer"/>
+        <element display="true" label="Event Name" max_length="40" name="name" type="string"/>
+        <element label="Number of attendees registered" max_length="40" name="number_of_attendees_registered" type="integer"/>
+        <index name="index">
+            <element name="u_reference_1"/>
+        </index>
+    </element>
+</database>
